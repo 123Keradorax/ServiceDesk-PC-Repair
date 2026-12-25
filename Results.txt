@@ -1,0 +1,22 @@
+﻿01 OK  D1 / Draft: IndexOutOfRangeException, Id 203
+02 OK  D2 / Draft: FormatException, Id,Item,Owner,Due,Status
+03 OK  D3 / Draft: 2 вместо 1
+04 OK  D1 / Work: 201, 202 • Строка 4: ожидается пять полей
+05 OK  valid: 2 записи, 0 предупреждений
+06 OK  D2 / Work: совпали все поля и строки
+07 OK  D3 / Work: 1, закрытая исключена
+08 OK  today: просрочена только 201
+09 OK  id • Строка 3: неверный Id
+10 OK  date • Строка 3: неверная дата
+11 OK  item • Строка 3: не задан компьютер или мастер
+12 OK  owner • Строка 3: не задан компьютер или мастер
+13 OK  status • Строка 3: неизвестный статус
+14 OK  separator • Строка 3: ожидается пять полей
+15 OK  empty • InvalidDataException
+16 OK  wrong • InvalidDataException
+17 OK  missing • FileNotFoundException
+18 OK  header: 0 записей
+19 OK  Мастер А: 201, 203, 204
+20 OK  Сохранены 6 записей по 5 полей в исходном порядке
+21 OK  Одинаковый срок: сортировка по Id, завершённая исключена
+22 OK  Экспорт поля с разделителем отклонён

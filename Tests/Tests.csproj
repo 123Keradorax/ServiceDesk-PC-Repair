@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Work/Rules.cs" Link="Rules.cs"/>
+    <None Include="../Data/*.csv" Link="Data/%(Filename)%(Extension)" CopyToOutputDirectory="Always"/>
+  </ItemGroup>
+</Project>
